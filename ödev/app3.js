@@ -1,4 +1,6 @@
 
+
+
 // //SADECE RAKAMDAN OLUŞAN PİN KONTROLÜ 
 // while (true) {
 //   let pinDeseni = /^\d{4}$/;
