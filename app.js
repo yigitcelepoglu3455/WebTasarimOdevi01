@@ -696,3 +696,10 @@
 // }
 // }
 
+
+
+function selamVer (){
+console.log("merhaba");
+}
+
+selamVer();
