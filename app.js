@@ -698,8 +698,104 @@
 
 
 
-function selamVer (){
-console.log("merhaba");
+// function selamVer (){
+// console.log("merhaba");
+// }
+
+// selamVer();
+
+
+// function selamVer2(isim){
+//     console.log("Merhaba "   +  isim);
+
+// }
+// selamVer2("ali");
+
+
+
+// function topla(a,b){
+// console.log(a + b);
+// }
+// topla(5,3);
+
+
+
+// function kare(x){
+//     return x * x;
+// }
+
+// let sonuc = kare(4);
+// console.log(sonuc); 
+
+
+
+// function yazdir(x){
+//     console.log(x);
+// }
+
+// function topla(){
+//     let toplam = 0;
+//     for(let i = 0;i  < arguments.length ; i++){
+//         toplam += arguments[i];
+//        }
+//        return toplam;
+// }
+// topla (1,2,3,4);
+
+
+// function a(){
+//     b();
+// }
+// function b(){
+//     console.log(b.caller);
+// }
+// a();
+
+
+
+// function carp(a,b,c) {}
+//     console.log(carp.length);
+
+// eval("2+3")
+// console.log(eval("2+3")); //5
+
+
+// let kod = "let a = 10; let b = 20; a + b;";
+// console.log(eval(kod)); //30
+
+//değerlerin sayı olup olmadığını kontrol etme
+// isFinite(10);
+// isFinite(Infinity);
+// console.log(isFinite(10)); //true
+// console.log(isFinite(Infinity)); //false
+
+
+// isNaN(10);
+// isNaN("abc");
+// console.log(isNaN(10)); //false
+// console.log(isNaN("abc")); //true
+
+
+// escape("merhaba Dünya");
+// unescape("merhaba Dünya");
+// console.log(escape("merhaba dünya")); //merhaba%20dünya
+// console.log(unescape("merhaba Dünya")); //İstanbul              
+
+
+// let url ="https://site.com/arama?q=javascript ders";
+// let encoded = encodeURI(url);
+
+// console.log(encoded);
+
+
+
+// let decoded = decodeURI(encoded);
+// console.log(decoded);
+
+
+for (let i = 1; i <= 10; i++) {
+  if (i % 2 === 0) {
+    console.log(i);
+  }
 }
 
-selamVer();
